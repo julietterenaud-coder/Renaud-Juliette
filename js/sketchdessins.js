@@ -17,6 +17,7 @@ for (let i = 1 ; i <4; i++) { imgListe [i - 1] = loadImage('ppinceaux/ppinceaux(
 
 
 function setup() {   
+	pixelDensity(2)
 		createCanvas(windowWidth,windowHeight);
                 imageMode(CENTER);
 
